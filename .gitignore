@@ -1,0 +1,7 @@
+.env
+.DS_Store
+backups/
+vault-data/
+vault-file/
+vault-logs/
+vault-certs/
